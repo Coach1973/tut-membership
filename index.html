@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南應大校友會｜贊助會員・榮譽會員 招募中</title>
+<meta name="description" content="台南應用科技大學校友會招募贊助會員（NT$1,500：Podcast 專訪＋一頁式個人簡介）與榮譽會員（NT$10,000：榮譽欄留名＋個人品牌網頁＋後續修改維護）。">
+<meta property="og:title" content="南應人的名字，值得被看見｜南應大校友會會員招募">
+<meta property="og:description" content="贊助會員讓你被聽見，榮譽會員讓你被記住。">
+<meta property="og:image" content="images/hero-campus.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#24142F; --plum-2:#35204A; --plum-3:#4A2D63; --violet:#8B5A96;
+  --cream:#F6EFE3; --paper:#FFFCF6; --ink:#24192C; --muted:#625667;
+  --gold:#C9A24B; --gold-lite:#EBD592; --gold-deep:#9C7A2C; --coral:#D2603A;
+  --line:rgba(36,25,44,.14); --line-d:rgba(235,213,146,.22);
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --latin:"Cormorant Garamond",Georgia,serif;
+  --r:18px; --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--sans);font-size:20px;line-height:1.75;color:var(--ink);background:var(--cream);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+button,input,select,textarea{font-size:20px}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.25;margin:0;letter-spacing:.01em}
+p{margin:0 0 .8em}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.latin{font-family:var(--latin);font-style:italic;letter-spacing:.04em}
+.kicker{font-family:var(--latin);font-style:italic;font-size:24px;letter-spacing:.08em;color:var(--gold-deep)}
+.dark .kicker{color:var(--gold-lite)}
+.sec{padding:120px 0;position:relative}
+.sec-h{max-width:820px;margin-bottom:56px}
+.sec-h h2{font-size:clamp(36px,5vw,60px);font-weight:900;margin:8px 0 18px}
+.sec-h p{font-size:22px;color:var(--muted)}
+.dark{background:var(--plum);color:#F4ECF6}
+.dark .sec-h p{color:#D7C8DC}
+.gold-text{background:linear-gradient(100deg,#B38A35 0%,#F3E2A6 38%,#C9A24B 52%,#F8EBC0 70%,#A9802F 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 6s ease-in-out infinite}
+@keyframes foil{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--sans);padding:18px 28px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;min-height:56px}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:linear-gradient(180deg,#F1DC97,#C9A24B);color:#2A1A10;box-shadow:0 10px 30px -10px rgba(201,162,75,.7),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-plum{background:var(--plum-2);color:#FFF6DD}
+.btn-plum:hover{background:var(--plum-3)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 10px 26px -10px rgba(210,96,58,.8)}
+
+/* progress + header */
+#progress{position:fixed;inset:0 auto auto 0;height:4px;width:100%;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--coral));z-index:60}
+header.top{position:sticky;top:0;z-index:50;background:rgba(36,20,47,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#F7EEDA;border-bottom:1px solid var(--line-d)}
+.top .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand .seal{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#F6E6AE,#B88F3A 70%);color:#2A1A10;font:900 20px/1 var(--serif)}
+.brand b{font:900 22px/1.2 var(--serif)}
+.brand span{display:block;font-size:20px;color:var(--gold-lite);font-family:var(--latin);font-style:italic}
+nav.menu{display:flex;align-items:center;gap:26px}
+nav.menu a{text-decoration:none;font-size:20px;opacity:.9}
+nav.menu a:hover{opacity:1;color:var(--gold-lite)}
+nav.menu .btn{padding:12px 22px;min-height:48px}
+.burger{display:none;background:none;border:0;color:inherit;width:52px;height:52px;cursor:pointer}
+.burger svg{width:30px;height:30px}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 78px);display:flex;align-items:center;color:#FBF4E4;overflow:hidden;background:var(--plum)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transform:scale(1.06);animation:kenburns 22s ease-in-out infinite alternate}
+@keyframes kenburns{to{transform:scale(1.14) translate(-1.5%,1%)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,14,38,.95) 0%,rgba(36,20,47,.86) 42%,rgba(36,20,47,.55) 100%),radial-gradient(circle at 80% 20%,rgba(201,162,75,.18),transparent 50%)}
+.hero .grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-in{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:80px 0 120px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:900;line-height:1.15;margin:14px 0 24px}
+.hero h1 em{font-style:normal;display:inline-block}
+.hero .lead{font-size:24px;color:#E8DBEA;max-width:560px}
+.hero .lead strong{color:var(--gold-lite)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-note{margin-top:18px;font-size:20px;color:#CDBBD3}
+.tickets{display:grid;gap:22px;perspective:1200px}
+.ticket{position:relative;display:grid;grid-template-columns:1fr auto;gap:18px;padding:28px 30px;border-radius:22px;text-decoration:none;transform-style:preserve-3d;transition:transform .25s ease, box-shadow .25s ease;will-change:transform}
+.ticket::before{content:"";position:absolute;right:150px;top:16px;bottom:16px;border-left:2px dashed currentColor;opacity:.25}
+.ticket .t-name{font:900 30px/1.2 var(--serif)}
+.ticket .t-sub{font-size:20px;margin-top:6px;opacity:.85}
+.ticket .t-price{text-align:right;min-width:120px;align-self:center}
+.ticket .t-price small{display:block;font-size:20px;opacity:.75}
+.ticket .t-price b{font:900 38px/1 var(--serif);font-variant-numeric:tabular-nums}
+.ticket .t-tag{position:absolute;top:-14px;left:24px;font-size:20px;line-height:1;padding:7px 14px;border-radius:999px;font-weight:700}
+.t-sponsor{background:var(--paper);color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.t-sponsor .t-tag{background:var(--coral);color:#fff}
+.t-honor{background:linear-gradient(135deg,#3A2250,#1E1029);color:#FBF0D2;border:1.5px solid rgba(235,213,146,.55);box-shadow:0 30px 70px -26px rgba(201,162,75,.45)}
+.t-honor .t-tag{background:linear-gradient(180deg,#F1DC97,#C9A24B);color:#2A1A10}
+.t-honor::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 30%,rgba(255,240,190,.22) 45%,transparent 60%);background-size:250% 100%;animation:sheen 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:20px;color:#DCCBE0;display:flex;align-items:center;gap:8px}
+.scroll-hint i{display:block;width:2px;height:28px;background:linear-gradient(var(--gold-lite),transparent);animation:drip 1.8s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{background:linear-gradient(180deg,#F1DC97,#C9A24B);color:#2A1A10;overflow:hidden;border-block:1px solid #9C7A2C}
+.marquee .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee span{font:700 22px/1 var(--serif);padding:20px 0;white-space:nowrap}
+.marquee span::after{content:"✦";margin:0 28px;color:#6B4E14}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.proof{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.proof:hover{transform:translateY(-6px);box-shadow:0 24px 50px -28px rgba(36,20,47,.45)}
+.proof .shot{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:#e9e1d3}
+.proof .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s ease}
+.proof:hover .shot img{transform:scale(1.04)}
+.proof .txt{padding:24px 26px 28px}
+.proof h3{font-size:26px;margin-bottom:8px}
+.proof p{color:var(--muted);margin:0}
+.proof .go{margin-top:14px;color:var(--plum-3);font-weight:700}
+.bridge{margin-top:72px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.eras{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.eras figure{margin:0;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4}
+.eras img{width:100%;height:100%;object-fit:cover;filter:sepia(.25) saturate(.9);transition:filter .3s ease,transform .4s ease}
+.eras figure:hover img{filter:none;transform:scale(1.06)}
+.eras figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 10px 10px;background:linear-gradient(transparent,rgba(20,10,28,.85));color:#FFF3D6;font:700 20px/1.3 var(--serif);text-align:center}
+.bridge blockquote{margin:0;font:700 clamp(28px,3.2vw,40px)/1.5 var(--serif);color:var(--plum-2)}
+.bridge blockquote mark{background:linear-gradient(transparent 62%,rgba(201,162,75,.45) 62%);color:inherit;padding:0 2px}
+.bridge p{color:var(--muted);margin-top:18px}
+
+/* sponsor */
+.sponsor{background:var(--paper)}
+.price-chip{display:inline-flex;align-items:baseline;gap:8px;padding:10px 22px;border-radius:999px;background:var(--cream);border:1px solid var(--line);font-size:20px;margin-top:6px}
+.price-chip b{font:900 34px/1 var(--serif);color:var(--coral)}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ben{border-radius:24px;padding:36px;position:relative;overflow:hidden;border:1px solid var(--line);background:var(--cream)}
+.ben h3{font-size:32px;margin:14px 0 12px}
+.ben p{color:var(--muted)}
+.ben .ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--plum-2);color:var(--gold-lite)}
+.ben .ico svg{width:34px;height:34px}
+.ben-pod{background:linear-gradient(160deg,#2F1B40,#1C0F25);color:#F4ECF6;border:0}
+.ben-pod p{color:#D7C8DC}
+.ben-pod .ico{background:var(--gold);color:#2A1A10}
+.pod-visual{margin-top:22px;display:grid;gap:18px}
+.pod-visual img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.wave{display:flex;align-items:center;gap:5px;height:80px}
+.wave i{flex:1;max-width:8px;border-radius:4px;background:linear-gradient(var(--gold-lite),var(--coral));height:20%;animation:eq 1.1s ease-in-out infinite alternate}
+@keyframes eq{to{height:100%}}
+.pod-on{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-weight:700;color:var(--gold-lite)}
+.pod-on::before{content:"";width:12px;height:12px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 0 rgba(255,90,78,.6);animation:rec 1.6s infinite}
+@keyframes rec{70%{box-shadow:0 0 0 12px rgba(255,90,78,0)}100%{box-shadow:0 0 0 0 rgba(255,90,78,0)}}
+.ben-edm .board{margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -26px rgba(0,0,0,.5)}
+.ben-edm .board figcaption{font-size:20px;color:var(--muted);padding:10px 14px;background:#fff}
+
+/* edm builder */
+.builder{margin-top:64px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start;background:var(--cream);border-radius:28px;padding:44px;border:1px solid var(--line)}
+.builder h3{font-size:34px}
+.builder .hint{color:var(--muted);margin:10px 0 24px}
+.field{display:grid;gap:6px;margin-bottom:16px}
+.field label{font-weight:700;font-size:20px}
+.field input,.field select,.field textarea{font:20px/1.5 var(--sans);padding:14px 16px;border-radius:12px;border:1.5px solid #CFC3B1;background:#fff;color:var(--ink);width:100%;min-height:56px}
+.field textarea{min-height:110px;resize:vertical}
+.swatches{display:flex;gap:12px;flex-wrap:wrap}
+.swatches button{width:52px;height:52px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #CFC3B1;cursor:pointer}
+.swatches button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--ink)}
+.edm-stage{position:sticky;top:110px}
+.edm{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(36,20,47,.55);transition:--c .3s}
+.edm-head{--c:#35204A;background:var(--c);color:#FFF8E6;padding:30px 30px 74px;position:relative;transition:background .35s ease}
+.edm-head .latin{font-size:22px;color:#F3E0A8}
+.edm-head h4{font-size:24px;margin-top:4px}
+.edm-ava{position:absolute;left:30px;bottom:-56px;width:120px;height:120px;border-radius:50%;border:5px solid #fff;display:grid;place-items:center;font:900 52px/1 var(--serif);color:#F3E0A8;background:var(--c);box-shadow:0 10px 24px -10px rgba(0,0,0,.5);transition:background .35s ease}
+.edm-body{padding:72px 30px 30px}
+.edm-name{font:900 36px/1.2 var(--serif)}
+.edm-meta{color:var(--muted);margin:6px 0 14px}
+.edm-title{display:inline-block;font-weight:700;padding:6px 14px;border-radius:10px;background:var(--cream)}
+.edm-intro{margin:18px 0 22px;font-size:21px}
+.edm-links{display:flex;flex-wrap:wrap;gap:10px}
+.edm-links a{display:inline-flex;align-items:center;gap:8px;font-size:20px;font-weight:700;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none}
+.edm-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 30px;background:var(--cream);font-size:20px;color:var(--muted)}
+.edm-foot b{color:var(--ink)}
+
+/* honor */
+.honor{background:radial-gradient(1200px 600px at 50% -10%,#4A2D63 0%,var(--plum) 60%);overflow:hidden}
+.honor .price-chip{background:rgba(255,255,255,.06);border-color:var(--line-d);color:#EADCEC}
+.honor .price-chip b{color:var(--gold-lite)}
+.hall{position:relative;border-radius:30px;padding:56px 44px 44px;background:linear-gradient(180deg,#2C1839,#1A0D22);border:1px solid var(--line-d);--mx:50%;--my:30%}
+.hall::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(235,213,146,.16),transparent 60%);pointer-events:none}
+.hall-title{text-align:center;margin-bottom:38px}
+.hall-title .latin{font-size:24px;color:var(--gold-lite)}
+.hall-title h3{font-size:clamp(30px,3.6vw,44px);font-weight:900}
+.plaques{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.plaque{position:relative;aspect-ratio:3/4;border-radius:14px;padding:12px;background:linear-gradient(145deg,#6E5320,#D9B866 30%,#8A6A28 55%,#E8CD7E 80%,#7A5C22);box-shadow:0 22px 40px -22px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.5);text-decoration:none;color:#2A1A10;transition:transform .25s ease}
+.plaque:hover{transform:translateY(-6px) rotate(-.6deg)}
+.plaque .in{height:100%;border-radius:8px;background:linear-gradient(170deg,#2E1A3C,#160B1D);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;color:#F4E3AE;border:1px solid rgba(255,230,160,.35);overflow:hidden;position:relative}
+.plaque .pic{width:62%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid #D9B866;margin-bottom:12px}
+.plaque .pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.plaque .pn{font:900 26px/1.25 var(--serif)}
+.plaque .pt{font-size:20px;color:#D9C9DE;line-height:1.4;margin-top:4px}
+.plaque .badge{position:absolute;top:10px;right:10px;font-size:20px;line-height:1;padding:6px 10px;border-radius:8px;background:rgba(235,213,146,.18);color:var(--gold-lite)}
+.plaque.empty .in{color:rgba(244,227,174,.55)}
+.plaque.empty .ring{width:62%;aspect-ratio:1;border-radius:50%;border:2px dashed rgba(235,213,146,.45);display:grid;place-items:center;margin-bottom:12px;font:900 44px/1 var(--serif)}
+.plaque.empty .pn{font-size:24px}
+.plaque.engraved .in::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,236,170,.55) 50%,transparent 65%);background-size:300% 100%;animation:engrave 1.3s ease-out forwards}
+@keyframes engrave{from{background-position:120% 0}to{background-position:-40% 0}}
+.plaque.engraved .ring{border-style:solid;color:#F4E3AE;background:radial-gradient(circle,#4A2D63,#24142F)}
+.engrave-form{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin-top:36px}
+.engrave-form label{font-size:20px;color:#E4D6E8}
+.engrave-form input{font:20px var(--sans);padding:14px 18px;border-radius:999px;border:1.5px solid var(--line-d);background:rgba(255,255,255,.06);color:#fff;min-height:56px;width:min(300px,100%)}
+.engrave-form input::placeholder{color:#B7A5BE}
+.engrave-msg{text-align:center;margin-top:16px;color:var(--gold-lite);min-height:1.75em}
+
+.brandpage{margin-top:90px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.browser{border-radius:16px;overflow:hidden;background:#EDE6DA;box-shadow:0 50px 90px -40px rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.1)}
+.browser .chrome{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#E2D9CB}
+.browser .chrome i{width:13px;height:13px;border-radius:50%;background:#E0675A}
+.browser .chrome i:nth-child(2){background:#E6B84B}.browser .chrome i:nth-child(3){background:#6DBB5E}
+.browser .url{margin-left:12px;flex:1;background:#fff;border-radius:8px;padding:4px 14px;font-size:20px;color:#5C5048;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.viewport{height:520px;overflow:hidden;position:relative}
+.viewport img{width:100%;animation:autoscroll 26s ease-in-out infinite alternate}
+.browser:hover .viewport img{animation-play-state:paused}
+@keyframes autoscroll{0%,8%{transform:translateY(0)}100%{transform:translateY(calc(-100% + 520px))}}
+.phone{position:absolute;right:-26px;bottom:-40px;width:170px;border-radius:28px;border:8px solid #120A17;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);background:#000}
+.bp-wrap{position:relative}
+.sections-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.sections-list span{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line-d);font-size:20px}
+.sections-list span::before{content:"";width:10px;height:10px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
+.brandpage h3{font-size:clamp(32px,3.6vw,46px);font-weight:900;margin:10px 0 16px}
+.brandpage p{color:#D7C8DC}
+.honor-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:70px}
+.honor-photos figure{margin:0;border-radius:16px;overflow:hidden;position:relative;aspect-ratio:4/3;background:#1A0D22}
+.honor-photos img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.honor-photos figure:hover img{transform:scale(1.05)}
+.honor-photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(16,8,22,.9));font-size:20px;color:#F3E6C4;line-height:1.4}
+
+.maint{margin-top:90px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.maint h3{font-size:clamp(30px,3.4vw,42px);font-weight:900;margin:10px 0 16px}
+.maint p{color:#D7C8DC}
+.log{list-style:none;margin:0;padding:0;border-left:2px solid var(--line-d)}
+.log li{position:relative;padding:0 0 26px 30px}
+.log li::before{content:"";position:absolute;left:-9px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--plum);border:3px solid var(--gold)}
+.log li b{display:block;font:700 24px/1.4 var(--serif);color:#FFF3D0}
+.log li span{color:#CDBBD3}
+.log .tag{display:inline-block;font-size:20px;line-height:1;padding:6px 12px;border-radius:999px;background:rgba(235,213,146,.16);color:var(--gold-lite);margin-bottom:8px}
+.skyteam{margin-top:80px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:30px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid var(--line-d)}
+.skyteam img{width:300px;border-radius:12px}
+.skyteam h4{font-size:28px;color:#FFF3D0;margin-bottom:6px}
+.skyteam p{margin:0;color:#D7C8DC}
+
+/* compare */
+.switch{display:inline-flex;padding:6px;border-radius:999px;background:#fff;border:1px solid var(--line);position:relative;margin-bottom:36px}
+.switch button{position:relative;z-index:1;font:700 20px var(--sans);padding:14px 28px;border:0;background:none;border-radius:999px;cursor:pointer;color:var(--muted);min-height:52px;transition:color .25s}
+.switch button[aria-pressed="true"]{color:#fff}
+.switch .pill{position:absolute;top:6px;bottom:6px;left:6px;border-radius:999px;background:var(--plum-2);transition:transform .35s cubic-bezier(.3,1.3,.5,1),width .35s}
+.ctable{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.ctable th,.ctable td{padding:22px 24px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:20px;transition:background .3s,opacity .3s}
+.ctable thead th{font:900 26px/1.3 var(--serif);background:var(--cream)}
+.ctable thead th small{display:block;font:700 22px var(--sans);color:var(--coral)}
+.ctable thead th.h small{color:var(--gold-deep)}
+.ctable tbody th{font-weight:700;width:22%;color:var(--plum-2)}
+.ctable tr:last-child td,.ctable tr:last-child th{border-bottom:0}
+.ctable[data-focus="s"] .h{opacity:.4}
+.ctable[data-focus="h"] .s{opacity:.4}
+.ctable[data-focus="s"] .s{background:#FFF6EC}
+.ctable[data-focus="h"] .h{background:#FBF4DE}
+.yes{color:#2E7D4F;font-weight:700}
+.no{color:#9A8F9C}
+
+/* quiz */
+.quiz{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.quiz-img{border-radius:24px;overflow:hidden;position:relative;aspect-ratio:4/5}
+.quiz-img img{width:100%;height:100%;object-fit:cover}
+.quiz-img .over{position:absolute;inset:auto 0 0 0;padding:60px 26px 24px;background:linear-gradient(transparent,rgba(22,11,30,.88));color:#FFF3D6;font:700 26px/1.45 var(--serif)}
+.qcard{background:#fff;border-radius:24px;padding:40px;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(36,20,47,.5)}
+.qsteps{display:flex;gap:8px;margin-bottom:24px}
+.qsteps i{flex:1;height:6px;border-radius:3px;background:#E7DFD2;transition:background .3s}
+.qsteps i.on{background:var(--coral)}
+.qcard h3{font-size:30px;margin-bottom:22px}
+.qopts{display:grid;gap:12px}
+.qopts button{font:20px/1.5 var(--sans);text-align:left;padding:18px 22px;border-radius:14px;border:1.5px solid #D8CDBC;background:var(--paper);cursor:pointer;transition:border-color .2s,background .2s,transform .15s;min-height:60px}
+.qopts button:hover{border-color:var(--plum-3);background:#F7F1FA;transform:translateX(4px)}
+.qresult .big{font:900 40px/1.25 var(--serif);margin:6px 0 12px}
+.qresult p{color:var(--muted)}
+.qresult .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative}
+.step .num{font:900 64px/1 var(--serif);color:transparent;-webkit-text-stroke:1.5px var(--gold-deep)}
+.step h3{font-size:26px;margin:14px 0 8px}
+.step p{color:var(--muted);margin:0}
+.step svg{position:absolute;right:22px;top:26px;width:46px;height:46px;color:var(--plum-3)}
+.step.h-only{background:linear-gradient(160deg,#2F1B40,#1C0F25);color:#F4ECF6;border:0}
+.step.h-only p{color:#D7C8DC}
+.step.h-only .num{-webkit-text-stroke-color:var(--gold-lite)}
+.step.h-only svg{color:var(--gold-lite)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-side img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:700 24px/1.45 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 36px/1 var(--sans);color:var(--coral);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 0 18px;margin:0}
+
+/* share */
+.share{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center}
+.posters{display:flex;gap:18px;align-items:flex-end}
+.poster{position:relative;border-radius:18px;overflow:hidden;color:#FFF7E2;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.poster img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,14,38,.35),rgba(28,14,38,.9))}
+.poster .pt{position:relative;z-index:1;padding:22px;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.poster .pt .latin{color:var(--gold-lite);font-size:20px}
+.poster .pt b{font:900 28px/1.3 var(--serif)}
+.poster .pt span{font-size:20px;line-height:1.45}
+.poster.v{width:280px;aspect-ratio:4/5}
+.poster.h{width:400px;aspect-ratio:16/9}
+.share-copy{background:#fff;border:1px dashed #CDBFA8;border-radius:16px;padding:22px 24px;margin:20px 0}
+.share-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* form */
+.join{background:linear-gradient(180deg,var(--plum) 0%,#1A0D22 100%)}
+.join-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.join-side h2{font-size:clamp(38px,5vw,62px);font-weight:900;margin:10px 0 18px}
+.join-side p{color:#D7C8DC}
+.join-side img{border-radius:20px;margin-top:26px;aspect-ratio:16/10;object-fit:cover;width:100%}
+form.apply{background:var(--paper);color:var(--ink);border-radius:28px;padding:40px;box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.tier-pick{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px;border:0;padding:0}
+.tier-pick legend{font-weight:700;margin-bottom:10px;font-size:20px}
+.tier-pick label{position:relative;display:block;cursor:pointer}
+.tier-pick input{position:absolute;opacity:0;inset:0}
+.tier-pick .card{display:block;padding:18px 20px;border-radius:16px;border:2px solid #D8CDBC;background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s}
+.tier-pick .card b{display:block;font:900 24px/1.3 var(--serif)}
+.tier-pick .card span{font-size:20px;color:var(--muted)}
+.tier-pick input:checked + .card{border-color:var(--plum-3);box-shadow:0 0 0 4px rgba(74,45,99,.15);transform:translateY(-2px)}
+.tier-pick input[value="榮譽會員"]:checked + .card{border-color:var(--gold-deep);background:#FFF9E8;box-shadow:0 0 0 4px rgba(201,162,75,.25)}
+.tier-pick input:focus-visible + .card{outline:3px solid var(--gold);outline-offset:3px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.req{color:var(--coral)}
+.err{display:none;color:#B3261E;font-size:20px}
+.field.bad input,.field.bad select{border-color:#B3261E;background:#FFF5F4}
+.field.bad .err,.tier-pick.bad ~ .err-tier{display:block}
+.err-tier{display:none;color:#B3261E;font-size:20px;margin:-10px 0 16px}
+.form-note{font-size:20px;color:var(--muted);margin-top:14px}
+.success{display:none;text-align:center;padding:20px 6px}
+.success .medal{width:120px;height:120px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#F6E6AE,#B88F3A 70%);color:#2A1A10;font:900 46px/1 var(--serif);box-shadow:0 20px 40px -18px rgba(156,122,44,.9);animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(.3) rotate(-30deg);opacity:0}}
+.success h3{font-size:34px;margin-bottom:12px}
+.success ol{text-align:left;margin:20px auto;max-width:520px;padding-left:1.4em}
+.success li{margin-bottom:10px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:80}
+
+/* footer */
+footer{background:#140A19;color:#CDBBD3;padding:56px 0 120px;font-size:20px}
+footer .row{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center;justify-content:space-between}
+footer .links{display:flex;flex-wrap:wrap;gap:12px 28px}
+footer a{color:#F1E3B8}
+footer small{font-size:20px}
+.mbar{display:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-in,.bridge,.builder,.brandpage,.maint,.quiz,.faq,.join-grid,.share{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .plaques{grid-template-columns:repeat(3,1fr)}
+  .edm-stage{position:static}
+  .skyteam{grid-template-columns:1fr}
+  .skyteam img{width:100%}
+  .phone{right:10px}
+}
+@media (max-width:760px){
+  body{font-size:20px}
+  .sec{padding:84px 0}
+  .wrap{width:min(var(--wrap),100% - 36px)}
+  nav.menu{position:fixed;top:78px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--plum);padding:10px 22px 26px;border-bottom:1px solid var(--line-d);transform:translateY(-120%);transition:transform .3s ease;visibility:hidden}
+  nav.menu.open{transform:none;visibility:visible}
+  nav.menu a{padding:16px 4px;border-bottom:1px solid var(--line-d)}
+  nav.menu .btn{margin-top:16px;justify-content:center;border-bottom:0}
+  .burger{display:grid;place-items:center}
+  .brand span{display:none}
+  .hero-in{padding:56px 0 100px;gap:40px}
+  .ticket{grid-template-columns:1fr;padding:30px 24px 24px}
+  .ticket::before{display:none}
+  .ticket .t-price{text-align:left}
+  .why-grid,.benefits,.steps,.f2,.tier-pick,.sections-list{grid-template-columns:1fr}
+  .plaques{grid-template-columns:1fr 1fr;gap:14px}
+  .plaque{aspect-ratio:auto;padding:8px}
+  .plaque .in{padding:16px 8px;min-height:250px;justify-content:flex-start}
+  .plaque .badge{position:static;margin-bottom:10px}
+  .plaque .pic,.plaque.empty .ring{width:76px;flex:none}
+  .plaque.empty .ring{font-size:32px;margin-top:6px}
+  .plaque .pn{font-size:21px}
+  .sec-h h2{font-size:32px}
+  .hero h1{font-size:40px}
+  .kicker{font-size:20px}
+  .builder h3{font-size:28px}
+  .ben{padding:26px 22px}
+  .edm-head,.edm-body,.edm-foot{padding-left:22px;padding-right:22px}
+  .edm-ava{left:22px}
+  .hall{padding:40px 16px 30px}
+  .builder,.qcard,form.apply{padding:26px 20px}
+  .eras{grid-template-columns:1fr 1fr}
+  .viewport{height:420px}
+  @keyframes autoscroll{0%,8%{transform:translateY(0)}100%{transform:translateY(calc(-100% + 420px))}}
+  .phone{display:none}
+  .honor-photos{grid-template-columns:1fr}
+  .ctable thead{display:none}
+  .ctable,.ctable tbody,.ctable tr,.ctable th,.ctable td{display:block;width:100%}
+  .ctable tbody th{background:var(--cream);border-bottom:0;padding-bottom:8px}
+  .ctable td{border-bottom:0;padding-top:6px}
+  .ctable td::before{content:attr(data-l);display:block;font-weight:700;color:var(--plum-3)}
+  .ctable tr{border-bottom:1px solid var(--line)}
+  .posters{flex-direction:column;align-items:stretch}
+  .poster.v,.poster.h{width:100%}
+  .pod-visual{grid-template-columns:1fr}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(36,20,47,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line-d)}
+  .mbar .btn{flex:1;justify-content:center;padding:14px 10px}
+  .scroll-hint{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="回到頁首">
+      <div class="seal">南</div>
+      <div><b>南應大校友會</b><span>Membership 2026</span></div>
+    </a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="主選單">
+      <a href="#why">為什麼是現在</a>
+      <a href="#sponsor">贊助會員</a>
+      <a href="#honor">榮譽會員</a>
+      <a href="#compare">比一比</a>
+      <a href="#faq">常見問題</a>
+      <a class="btn btn-gold" href="#join">我要加入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"><img src="images/hero-campus.webp" alt="南應大校園前，穿著紫色 TUT 上衣的學生揮舞校旗"></div>
+  <div class="grain"></div>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker">TUT Alumni · Sponsor &amp; Honorary Members</div>
+      <h1>南應人的名字，<br><em class="gold-text">值得被看見。</em></h1>
+      <p class="lead">校友會正式招募兩種會員——<strong>贊助會員</strong>，讓你的故事被聽見；<strong>榮譽會員</strong>，讓你的名字被記住。</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#join" data-pick="榮譽會員">成為榮譽會員</a>
+        <a class="btn btn-ghost" href="#join" data-pick="贊助會員">先當贊助會員</a>
+      </div>
+      <p class="hero-note">還在猶豫？<a href="#quiz">30 秒測一下哪個適合你 →</a></p>
+    </div>
+    <div class="tickets">
+      <a class="ticket t-sponsor tilt" href="#sponsor">
+        <span class="t-tag">讓你被聽見</span>
+        <div><div class="t-name">贊助會員</div><div class="t-sub">Podcast 專訪＋一頁式個人簡介 EDM</div></div>
+        <div class="t-price"><small>NT$</small><b data-count="1500">1,500</b></div>
+      </a>
+      <a class="ticket t-honor tilt" href="#honor">
+        <span class="t-tag">讓你被記住</span>
+        <div><div class="t-name">榮譽會員</div><div class="t-sub">掛上榮譽欄＋專屬個人品牌網頁＋後續修改維護</div></div>
+        <div class="t-price"><small>NT$</small><b data-count="10000">10,000</b></div>
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint"><i></i>往下看兩種會員的差別</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Podcast 專訪</span><span>一頁式個人簡介 EDM</span><span>校友會榮譽欄留名</span><span>專屬個人品牌網頁</span><span>專人修改與維護</span><span>跨世代南應人脈</span>
+  <span>Podcast 專訪</span><span>一頁式個人簡介 EDM</span><span>校友會榮譽欄留名</span><span>專屬個人品牌網頁</span><span>專人修改與維護</span><span>跨世代南應人脈</span>
+</div></div>
+
+<!-- WHY -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="kicker">Why now</div>
+      <h2>校友會已經動起來了，<br>下一步，讓你被看見。</h2>
+      <p>召集令發出去、記憶牆貼滿回憶、理監事一個個上了名單。散落各地的南應人正在回來——接下來，我們想把每一位校友的專業和故事，好好地介紹給彼此。</p>
+    </div>
+    <div class="why-grid">
+      <a class="proof" href="https://event.bymyway.com/tut/" target="_blank" rel="noopener">
+        <div class="shot"><img src="images/shot-tut.webp" alt="台南應用科技大學校友會召集令網頁畫面"></div>
+        <div class="txt"><h3>校友召集令</h3><p>填姓名與電話 30 秒加入，台南、台中、高雄、台北、嘉義五個分會一起找人。</p><div class="go">看召集令 ↗</div></div>
+      </a>
+      <a class="proof" href="https://event.bymyway.com/curated/tut-memory/" target="_blank" rel="noopener">
+        <div class="shot"><img src="images/memory-hero.webp" alt="南應大校友互動記憶牆的主視覺插畫"></div>
+        <div class="txt"><h3>校友互動記憶牆</h3><p>時光走廊、回憶相簿、線上講座票選——校友們正在把南應的記憶貼回來。</p><div class="go">逛記憶牆 ↗</div></div>
+      </a>
+      <a class="proof" href="https://event.bymyway.com/curated/tut-memory/#join" target="_blank" rel="noopener">
+        <div class="shot"><img src="images/shot-board.webp" alt="理監事校友名單的卡片頁面，每張卡有照片、職稱與簡介按鈕"></div>
+        <div class="txt"><h3>理監事校友名單</h3><p>每位理監事都有照片、頭銜與簡介。贊助會員的一頁式簡介，就是這個等級。</p><div class="go">看理監事卡片 ↗</div></div>
+      </a>
+    </div>
+
+    <div class="bridge">
+      <div class="eras">
+        <figure><img src="images/era-1965.webp" alt="家專時代的校園插畫"><figcaption>家專時代</figcaption></figure>
+        <figure><img src="images/era-1997.webp" alt="1997 年台南女子技術學院時期插畫"><figcaption>1997</figcaption></figure>
+        <figure><img src="images/era-2006.webp" alt="2006 年開始招收男生的校園插畫"><figcaption>2006</figcaption></figure>
+        <figure><img src="images/era-2010.webp" alt="2010 年定名台南應用科技大學插畫"><figcaption>2010</figcaption></figure>
+      </div>
+      <div>
+        <blockquote>一所走過一甲子的學校，<br>值得有一面<mark>屬於校友的榮譽牆</mark>。</blockquote>
+        <p>從家專、女子技術學院、科技大學到今天的南應大，一屆一屆的學長姊在演藝、設計、藝術、餐飲、教育、公共事務發光。你的會費，會成為校友會辦講座、做專訪、維護平台的力量；而你，也會成為下一屆南應人看見的榜樣。</p>
+        <a class="btn btn-plum" href="#compare">直接看兩種會員比一比</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPONSOR -->
+<section class="sec sponsor" id="sponsor">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="kicker">Sponsor Member</div>
+      <h2>贊助會員：<br>讓你的故事被聽見。</h2>
+      <span class="price-chip">會費 <b>NT$1,500</b></span>
+    </div>
+    <div class="benefits">
+      <article class="ben ben-pod">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></div>
+        <h3>Podcast 專訪</h3>
+        <p>校友會邀你上 Podcast，聊你在南應的那幾年、你現在做的事、想對學弟妹說的話。你的聲音，會被更多南應人聽見。</p>
+        <div class="pod-visual">
+          <img data-slot="IMG-001" src="images/podcast-placeholder.webp" alt="校友在溫暖的錄音室裡接受 Podcast 專訪（示意圖）">
+          <div>
+            <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="pod-on">ON AIR・南應人專訪</div>
+          </div>
+        </div>
+      </article>
+      <article class="ben ben-edm">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2.5"/><path d="M14 9h4M14 13h4M6 16h12"/></svg></div>
+        <h3>一頁式個人簡介 EDM</h3>
+        <p>比照理監事校友的待遇：一張好看的個人簡介——照片、頭銜、幾句話介紹你，再加上你的官網、粉專、LINE 等超連結，想轉傳給客戶、朋友都方便。</p>
+        <figure class="board"><img src="images/shot-board.webp" alt="理監事校友卡片範例"><figcaption>參考：記憶牆上的理監事校友卡片</figcaption></figure>
+      </article>
+    </div>
+
+    <div class="builder" id="builder">
+      <div>
+        <div class="kicker">Try it</div>
+        <h3>現在就試做你的簡介卡</h3>
+        <p class="hint">輸入看看，右邊會即時變成你的樣子。這只是試玩，資料不會送出；正式版由校友會幫你排版。</p>
+        <div class="field"><label for="b-name">姓名</label><input id="b-name" maxlength="12" placeholder="例如：陳美玲" autocomplete="off"></div>
+        <div class="field"><label for="b-class">畢業年與科系</label><input id="b-class" maxlength="24" placeholder="例如：85 級 服裝設計科" autocomplete="off"></div>
+        <div class="field"><label for="b-title">現在的頭銜</label><input id="b-title" maxlength="28" placeholder="例如：美玲烘焙工作室 主理人" autocomplete="off"></div>
+        <div class="field"><label for="b-intro">一句話介紹自己</label><textarea id="b-intro" maxlength="80" placeholder="例如：把台南的老味道，做成年輕人也愛的伴手禮。"></textarea></div>
+        <div class="field"><label>換個主色</label>
+          <div class="swatches" role="group" aria-label="簡介卡主色">
+            <button type="button" style="background:#35204A" data-c="#35204A" aria-pressed="true" aria-label="南應紫"></button>
+            <button type="button" style="background:#2F4A3C" data-c="#2F4A3C" aria-pressed="false" aria-label="墨綠"></button>
+            <button type="button" style="background:#C9563A" data-c="#C9563A" aria-pressed="false" aria-label="磚紅"></button>
+            <button type="button" style="background:#23304A" data-c="#23304A" aria-pressed="false" aria-label="深藍"></button>
+            <button type="button" style="background:#8A6A28" data-c="#8A6A28" aria-pressed="false" aria-label="古金"></button>
+          </div>
+        </div>
+      </div>
+      <div class="edm-stage">
+        <div class="edm" aria-live="polite">
+          <div class="edm-head" id="edm-head">
+            <div class="latin">TUT Alumni · Sponsor Member</div>
+            <h4>南應人專訪・校友簡介</h4>
+            <div class="edm-ava" id="e-ava">陳</div>
+          </div>
+          <div class="edm-body">
+            <div class="edm-name" id="e-name">陳美玲</div>
+            <div class="edm-meta" id="e-class">85 級 服裝設計科</div>
+            <span class="edm-title" id="e-title">美玲烘焙工作室 主理人</span>
+            <p class="edm-intro" id="e-intro">把台南的老味道，做成年輕人也愛的伴手禮。</p>
+            <div class="edm-links">
+              <a href="#builder">官方網站 ↗</a><a href="#builder">Facebook ↗</a><a href="#builder">LINE ↗</a><a href="#builder">收聽 Podcast ↗</a>
+            </div>
+          </div>
+          <div class="edm-foot"><span>台南應用科技大學校友會</span><b>贊助會員</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HONOR -->
+<section class="sec honor dark" id="honor">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="kicker">Honorary Member</div>
+      <h2>榮譽會員：<br><span class="gold-text">讓你的名字被記住。</span></h2>
+      <p>名字掛上校友會的榮譽欄，點進去是一整頁屬於你的個人品牌網站——和「顧問師天團」同一個級別。上線之後，修改與維護也交給我們。</p>
+      <span class="price-chip">會費 <b>NT$10,000</b></span>
+    </div>
+
+    <div class="hall" id="hall">
+      <div class="hall-title">
+        <div class="latin">Hall of Honor</div>
+        <h3>南應大校友會・榮譽會員榮譽欄</h3>
+      </div>
+      <div class="plaques" id="plaques">
+        <a class="plaque" href="https://event.bymyway.com/curated/charles-lin/" target="_blank" rel="noopener">
+          <div class="in">
+            <span class="badge">品牌頁範例</span>
+            <div class="pic"><img src="images/charles-portrait.webp" alt="林家旭博士半身照"></div>
+            <div class="pn">林家旭 博士</div>
+            <div class="pt">台灣形象設計發展協會理事長</div>
+          </div>
+        </a>
+        <div class="plaque empty"><div class="in"><div class="ring">?</div><div class="pn">虛位以待</div><div class="pt">下一位南應之光</div></div></div>
+        <div class="plaque empty"><div class="in"><div class="ring">?</div><div class="pn">虛位以待</div><div class="pt">下一位南應之光</div></div></div>
+        <div class="plaque empty"><div class="in"><div class="ring">?</div><div class="pn">虛位以待</div><div class="pt">下一位南應之光</div></div></div>
+      </div>
+      <form class="engrave-form" id="engrave" autocomplete="off" data-works-form="tut-membership">
+        <label for="eg-name">把你的名字刻上去看看：</label>
+        <input name="name" id="eg-name" maxlength="10" placeholder="輸入你的名字">
+        <button class="btn btn-gold" type="submit">刻上榮譽欄</button>
+      </form>
+      <p class="engrave-msg" id="engrave-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="brandpage">
+      <div class="bp-wrap">
+        <div class="browser">
+          <div class="chrome"><i></i><i></i><i></i><div class="url">event.bymyway.com/curated/charles-lin/</div></div>
+          <div class="viewport"><img src="images/shot-charles-long.webp" alt="林家旭博士個人品牌網頁的完整長圖，包含學經歷、專長、生活事蹟、媒體牆"></div>
+        </div>
+        <div class="phone"><img src="images/mob-charles.webp" alt="林家旭博士品牌網頁的手機版畫面"></div>
+      </div>
+      <div>
+        <div class="kicker">Your Brand Page</div>
+        <h3>點進去，是一整頁<br>屬於你的品牌網站。</h3>
+        <p>以林家旭博士的頁面為例：從輔大織品系、百貨與品牌業界，到大學講台與水墨飛白個展，一整條人生路被說得清清楚楚。榮譽會員拿到的，就是這個規格。</p>
+        <div class="sections-list">
+          <span>學經歷</span><span>專長</span><span>生活事蹟時間軸</span><span>公益足跡</span><span>媒體牆</span><span>照片牆＋放大檢視</span><span>聯絡與邀約</span><span>電腦、手機都好看</span>
+        </div>
+        <a class="btn btn-gold" href="https://event.bymyway.com/curated/charles-lin/" target="_blank" rel="noopener">打開完整範例頁 ↗</a>
+      </div>
+    </div>
+
+    <div class="honor-photos">
+      <figure><img src="images/charles-expo.webp" alt="林家旭與台灣小姐王韻雅在個展會場合影"><figcaption>照片牆：個展現場的高光時刻</figcaption></figure>
+      <figure><img src="images/charles-ink.webp" alt="林家旭以黑色墨水與水彩創作的時尚人像插畫"><figcaption>作品展示：水墨飛白時尚插畫</figcaption></figure>
+      <figure><img src="images/shot-memory-long.webp" alt="校友記憶牆網頁畫面" style="object-position:top"><figcaption>串連校友會平台：記憶牆、講座、召集令</figcaption></figure>
+    </div>
+
+    <div class="maint">
+      <div>
+        <div class="kicker">Maintained for you</div>
+        <h3>上線不是結束，<br>是開始。</h3>
+        <p>這是榮譽會員跟贊助會員最大的差別：你的品牌頁會跟著你成長。有新的頭銜、新的得獎、新的報導或活動，傳給我們，校友會幫你改好、更新好。</p>
+      </div>
+      <ol class="log">
+        <li><span class="tag">上線</span><b>你的品牌頁正式掛上榮譽欄</b><span>學經歷、專長、事蹟、照片牆一次到位。</span></li>
+        <li><span class="tag">更新</span><b>接任新職務？傳一句話給我們</b><span>頭銜、簡介跟著改，不用自己動手。</span></li>
+        <li><span class="tag">新增</span><b>上了報導、辦了活動</b><span>媒體牆、照片牆幫你補上新的一頁。</span></li>
+        <li><span class="tag">持續</span><b>一直都是最新的你</b><span>朋友、客戶點進來，看到的永遠是現在的你。</span></li>
+      </ol>
+    </div>
+
+    <div class="skyteam">
+      <img src="images/shot-skyteam.webp" alt="人才軍火庫顧問師天團網頁畫面">
+      <div><h4>和「顧問師天團」同一個級別</h4><p>人才軍火庫收錄的博士、企業經營者、產業顧問與創作人，每一位都有自己的品牌頁。榮譽會員的頁面，就是用同樣的規格來做。</p></div>
+      <a class="btn btn-ghost" href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">看顧問師天團 ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec" id="compare">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="kicker">Side by side</div>
+      <h2>兩種會員，比一比。</h2>
+      <p>點下面的開關，看各自拿到什麼。</p>
+    </div>
+    <div class="switch" role="group" aria-label="切換要看的會員">
+      <span class="pill" aria-hidden="true"></span>
+      <button type="button" data-f="all" aria-pressed="true">一起看</button>
+      <button type="button" data-f="s" aria-pressed="false">贊助會員</button>
+      <button type="button" data-f="h" aria-pressed="false">榮譽會員</button>
+    </div>
+    <table class="ctable" id="ctable" data-focus="all">
+      <thead><tr><th></th><th class="s">贊助會員<small>NT$1,500</small></th><th class="h">榮譽會員<small>NT$10,000</small></th></tr></thead>
+      <tbody>
+        <tr><th>Podcast 專訪</th><td class="s" data-l="贊助會員"><span class="yes">✓ 包含</span></td><td class="h" data-l="榮譽會員"><span class="yes">✓ 包含</span></td></tr>
+        <tr><th>你的頁面</th><td class="s" data-l="贊助會員">一頁式個人簡介 EDM＋超連結</td><td class="h" data-l="榮譽會員">專屬個人品牌網頁（顧問師天團等級）</td></tr>
+        <tr><th>內容有多深</th><td class="s" data-l="贊助會員">照片、頭銜、簡介、幾個常用連結</td><td class="h" data-l="榮譽會員">學經歷、專長、生活事蹟、公益足跡、媒體牆、照片牆、聯絡</td></tr>
+        <tr><th>出現在哪裡</th><td class="s" data-l="贊助會員">比照理監事校友簡介的待遇</td><td class="h" data-l="榮譽會員">校友會「榮譽會員榮譽欄」，點名字直達你的品牌頁</td></tr>
+        <tr><th>後續修改與維護</th><td class="s" data-l="贊助會員"><span class="no">—</span></td><td class="h" data-l="榮譽會員"><span class="yes">✓ 校友會負責</span></td></tr>
+        <tr><th>最適合</th><td class="s" data-l="贊助會員">想先跟校友會連上線、讓同學知道你在做什麼</td><td class="h" data-l="榮譽會員">想在南應人脈圈建立個人品牌、接案、被邀約</td></tr>
+      </tbody>
+    </table>
+    <div class="hero-cta">
+      <a class="btn btn-plum" href="#join" data-pick="贊助會員">我選贊助會員</a>
+      <a class="btn btn-gold" href="#join" data-pick="榮譽會員">我選榮譽會員</a>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec sponsor" id="quiz">
+  <div class="wrap quiz">
+    <div class="quiz-img">
+      <img src="images/era-2010.webp" alt="南應大校園插畫">
+      <div class="over">不知道選哪個？<br>回答三題，幫你配對。</div>
+    </div>
+    <div class="qcard" id="qcard" aria-live="polite">
+      <div class="qsteps"><i class="on"></i><i></i><i></i></div>
+      <div id="qbody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="sec" id="steps">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="kicker">How it works</div>
+      <h2>加入之後，會發生什麼事？</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg><div class="num">01</div><h3>填表選方案</h3><p>姓名、手機、分會必填，其餘之後再補也可以。</p></div>
+      <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div class="num">02</div><h3>專人聯繫</h3><p>確認方案、說明繳費方式，並約好 Podcast 專訪時間。</p></div>
+      <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg><div class="num">03</div><h3>交照片與資料</h3><p>照片、經歷、想放的連結交給我們，沒整理好也沒關係，我們陪你整理。</p></div>
+      <div class="step h-only"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/></svg><div class="num">04</div><h3>上線・掛上榮譽欄</h3><p>簡介或品牌頁上線；榮譽會員之後的修改與維護，校友會持續負責。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sponsor" id="faq">
+  <div class="wrap faq">
+    <div class="faq-side">
+      <div class="sec-h" style="margin-bottom:28px"><div class="kicker">FAQ</div><h2>常見問題</h2></div>
+      <img src="images/era-1997.webp" alt="南應大校園裡的學姊們插畫">
+    </div>
+    <div>
+      <details open><summary>贊助會員跟榮譽會員，最大的差別是什麼？</summary><p>贊助會員拿到的是 Podcast 專訪和一頁式個人簡介 EDM，規格比照理監事校友卡片；榮譽會員的名字掛在校友會榮譽欄上，點進去是一整頁個人品牌網站，而且之後的修改與維護都由校友會負責。</p></details>
+      <details><summary>我沒有整理好的簡介和照片，可以申請嗎？</summary><p>可以。表單只要姓名、手機和分會，送出後專人會跟你聯繫，一步一步把需要的照片和資料整理出來。</p></details>
+      <details><summary>Podcast 專訪要聊什麼？</summary><p>聊你在南應的回憶、現在在做的事，以及想對學弟妹說的話。錄音時間和方式，專人會跟你約。</p></details>
+      <details><summary>榮譽會員的「後續修改與維護」是什麼意思？</summary><p>品牌頁上線後，你有新的頭銜、得獎、報導或活動，傳給校友會，我們幫你更新到頁面上，不用自己學架網站。</p></details>
+      <details><summary>會費怎麼繳？</summary><p>送出表單後，專人會跟你聯繫，說明繳費方式並確認你選的方案。</p></details>
+      <details><summary>我還沒加入校友會，可以直接申請嗎？</summary><p>可以，表單裡選好你想加入的分會（台南、台中、高雄、台北、嘉義），我們會一起幫你登記。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- SHARE -->
+<section class="sec" id="share">
+  <div class="wrap share">
+    <div class="posters">
+      <div class="poster v"><img data-slot="IMG-002" src="images/hero-campus.webp" alt="南應大校園黃昏與校旗，作為直式轉傳海報背景"><div class="pt"><span class="latin">TUT Alumni</span><b>南應人的名字，<br>值得被看見。</b><span>贊助會員 1,500<br>榮譽會員 10,000</span></div></div>
+      <div class="poster h"><img data-slot="IMG-003" src="images/memory-hero.webp" alt="南應大校園插畫，作為橫式轉傳海報背景"><div class="pt"><span class="latin">Hall of Honor</span><b>校友會榮譽會員招募中</b><span>掛上榮譽欄・專屬品牌網頁</span></div></div>
+    </div>
+    <div>
+      <div class="kicker">Pass it on</div>
+      <h2 style="font-size:clamp(34px,4.4vw,52px);font-weight:900;margin:8px 0 10px">轉給那位最該被看見的學長姊。</h2>
+      <p style="color:var(--muted)">你身邊一定有一位在自己領域發光的南應人。把這頁傳給他。</p>
+      <div class="share-copy" id="share-text">南應大校友會招募贊助會員、榮譽會員！贊助會員 1,500 元有 Podcast 專訪＋個人簡介；榮譽會員 10,000 元掛上榮譽欄、做一整頁個人品牌網頁，還幫你維護。南應人，換你被看見了！</div>
+      <div class="share-btns">
+        <button class="btn btn-plum" type="button" id="btn-share">分享這一頁</button>
+        <a class="btn btn-ghost" id="btn-line" href="#" target="_blank" rel="noopener">傳到 LINE</a>
+        <button class="btn btn-ghost" type="button" id="btn-copy">複製文案和連結</button>
+      </div>
+      <p class="engrave-msg" id="share-msg" style="color:var(--plum-3)" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="sec join dark" id="join">
+  <div class="wrap join-grid">
+    <div class="join-side">
+      <div class="kicker">Join us</div>
+      <h2>南應人，<br><span class="gold-text">換你被看見了。</span></h2>
+      <p>選好方案，留下姓名、手機和分會就可以送出。其他資料不急，專人聯繫時再慢慢補。</p>
+      <img src="images/era-2006.webp" alt="南應大校園裡同學們的插畫">
+    </div>
+    <form class="apply" id="apply" data-works-form="tut-membership" novalidate>
+      <div id="form-body">
+        <fieldset class="tier-pick" id="tier-pick">
+          <legend>選擇方案 <span class="req">＊</span></legend>
+          <label><input type="radio" name="方案" value="贊助會員" required><span class="card"><b>贊助會員</b><span>NT$1,500・Podcast＋簡介 EDM</span></span></label>
+          <label><input type="radio" name="方案" value="榮譽會員"><span class="card"><b>榮譽會員</b><span>NT$10,000・榮譽欄＋品牌網頁＋維護</span></span></label>
+        </fieldset>
+        <p class="err-tier" id="err-tier">請選一個方案</p>
+        <div class="f2">
+          <div class="field"><label for="f-name">姓名 <span class="req">＊</span></label><input id="f-name" name="姓名" required autocomplete="name"><span class="err">請填寫姓名</span></div>
+          <div class="field"><label for="f-phone">手機 <span class="req">＊</span></label><input id="f-phone" name="手機" type="tel" inputmode="numeric" required autocomplete="tel" placeholder="0912345678"><span class="err">請填寫 09 開頭的 10 碼手機號碼</span></div>
+          <div class="field"><label for="f-mail">Email（選填）</label><input id="f-mail" name="Email" type="email" autocomplete="email"><span class="err">Email 格式好像不太對</span></div>
+          <div class="field"><label for="f-branch">分會 <span class="req">＊</span></label>
+            <select id="f-branch" name="分會" required><option value="">請選擇分會</option><option>台南校友會</option><option>台中校友會</option><option>高雄校友會</option><option>台北校友會</option><option>嘉義校友會</option></select><span class="err">請選擇一個分會</span></div>
+          <div class="field"><label for="f-year">畢業年（選填）</label><input id="f-year" name="畢業年" placeholder="例如：85 級"></div>
+          <div class="field"><label for="f-dept">科系（選填）</label><input id="f-dept" name="科系" placeholder="例如：美術工藝科"></div>
+        </div>
+        <div class="field"><label for="f-job">現職或專業（選填）</label><input id="f-job" name="現職" placeholder="例如：餐飲、設計、教育、演藝…"></div>
+        <div class="field"><label for="f-note">想對校友會說的話（選填）</label><textarea id="f-note" name="備註" placeholder="想在 Podcast 聊什麼、想放哪些連結，都可以先寫"></textarea></div>
+        <button class="btn btn-coral" type="submit" style="width:100%;justify-content:center">送出申請</button>
+        <p class="form-note">送出後專人會與你聯繫，說明繳費方式與後續流程。</p>
+      </div>
+      <div class="success" id="success" tabindex="-1">
+        <div class="medal">南</div>
+        <h3 id="succ-title">申請成功！</h3>
+        <p>謝謝你，學長姊！我們會盡快與你聯繫。</p>
+        <ol>
+          <li>加入佩佩老師 LINE 官方帳號</li>
+          <li>在對話框傳送「我已經送出會員申請」</li>
+          <li>等專人聯繫，確認方案與繳費方式</li>
+        </ol>
+        <a class="btn btn-coral" href="https://line.me/R/ti/p/@701ohlly" target="_blank" rel="noopener">加入佩佩老師 LINE</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <small>© 2026 台南應用科技大學校友會｜贊助會員・榮譽會員招募</small>
+    <div class="links">
+      <span>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</span>
+      <span>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></span>
+      <span>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></span>
+      <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" style="color:#F4ECF6" href="#join" data-pick="贊助會員">贊助 1,500</a>
+  <a class="btn btn-gold" href="#join" data-pick="榮譽會員">榮譽 10,000</a>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* progress */
+const pg=$('#progress');
+const onScroll=()=>{const h=document.documentElement;pg.style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight||1)})`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* menu */
+const burger=$('.burger'),menu=$('#menu');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
+
+/* tilt */
+if(!reduce && matchMedia('(hover:hover)').matches){
+  $$('.tilt').forEach(el=>{
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg) translateZ(0)`});
+    el.addEventListener('pointerleave',()=>el.style.transform='');
+  });
+}
+
+/* price roll-up (text is already correct without JS) */
+if(!reduce){
+  $$('[data-count]').forEach(el=>{
+    const end=+el.dataset.count,t0=performance.now(),d=1400;
+    const step=t=>{const p=Math.min(1,(t-t0)/d),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('en-US');if(p<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  });
+}
+
+/* wave delays */
+$$('.wave i').forEach((b,i)=>{b.style.animationDelay=(i*0.09%0.8)+'s';b.style.animationDuration=(0.7+((i*37)%5)/10)+'s'});
+
+/* EDM builder */
+const map=[['#b-name','#e-name','陳美玲'],['#b-class','#e-class','85 級 服裝設計科'],['#b-title','#e-title','美玲烘焙工作室 主理人'],['#b-intro','#e-intro','把台南的老味道，做成年輕人也愛的伴手禮。']];
+map.forEach(([i,o,d])=>$(i).addEventListener('input',()=>{const v=$(i).value.trim()||d;$(o).textContent=v;if(i==='#b-name')$('#e-ava').textContent=[...v][0]}));
+$$('.swatches button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.swatches button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('#edm-head').style.setProperty('--c',b.dataset.c);$('#e-ava').style.background=b.dataset.c;
+}));
+
+/* hall spotlight */
+const hall=$('#hall');
+hall.addEventListener('pointermove',e=>{const r=hall.getBoundingClientRect();hall.style.setProperty('--mx',(e.clientX-r.left)+'px');hall.style.setProperty('--my',(e.clientY-r.top)+'px')});
+
+/* engrave */
+$('#engrave').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=$('#eg-name').value.trim(),msg=$('#engrave-msg');
+  if(!n){msg.textContent='先輸入你的名字喔';$('#eg-name').focus();return}
+  let p=$('#plaques .plaque.empty:not(.engraved)')||$$('#plaques .plaque.engraved').pop();
+  p.classList.remove('engraved');void p.offsetWidth;p.classList.add('engraved');
+  p.querySelector('.ring').textContent=[...n][0];
+  p.querySelector('.pn').textContent=n;
+  p.querySelector('.pt').textContent='南應大校友會 榮譽會員';
+  msg.textContent=`${n}，你的名字很適合掛在這裡。想讓它成真？`;
+  if(!$('#engrave-go')){const a=document.createElement('a');a.id='engrave-go';a.href='#join';a.className='btn btn-gold';a.style.marginTop='14px';a.textContent='申請成為榮譽會員';a.dataset.pick='榮譽會員';a.addEventListener('click',pickHandler);a.style.display='table';a.style.margin='14px auto 0';msg.insertAdjacentElement('afterend',a)}
+  const f=$('#f-name');if(!f.value)f.value=n;
+});
+
+/* compare switch */
+const sw=$('.switch'),pill=sw.querySelector('.pill');
+const movePill=b=>{pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft-6}px)`};
+sw.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  sw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));movePill(b);$('#ctable').dataset.focus=b.dataset.f;
+}));
+const initPill=()=>movePill(sw.querySelector('[aria-pressed="true"]'));
+addEventListener('load',initPill);addEventListener('resize',initPill);initPill();
+
+/* quiz */
+const Q=[
+  {q:'你最希望加入校友會之後……',o:[['讓老同學知道我現在在做什麼',0],['讓更多人認識我的專業、找我合作',2]]},
+  {q:'說到「自己的網頁」，你的狀況是？',o:[['有粉專或官網了，缺一張好轉傳的簡介',0],['一直想要一個像樣的個人品牌頁',2],['完全沒有，但不急',0]]},
+  {q:'資料更新這件事……',o:[['偶爾才有新消息，自己來就好',0],['常有新活動、新頭銜，希望有人幫我顧',2]]}
+];
+let qi=0,score=0;
+const qb=$('#qbody'),bars=$$('.qsteps i');
+const renderQ=()=>{
+  bars.forEach((b,i)=>b.classList.toggle('on',i<=qi));
+  if(qi<Q.length){
+    qb.innerHTML=`<h3>${qi+1}／3　${Q[qi].q}</h3><div class="qopts">${Q[qi].o.map((o,i)=>`<button type="button" data-i="${i}">${o[0]}</button>`).join('')}</div>`;
+    qb.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{score+=Q[qi].o[b.dataset.i][1];qi++;renderQ()}));
+  }else{
+    const h=score>=4;
+    qb.innerHTML=`<div class="qresult"><div class="kicker">你的配對結果</div><div class="big">${h?'榮譽會員最適合你':'從贊助會員開始剛剛好'}</div><p>${h?'你需要的是一個會跟著你成長的品牌頁，掛在榮譽欄上，之後的更新也交給校友會。':'一次 Podcast 專訪＋一張好轉傳的簡介 EDM，就能讓南應人重新認識你。'}</p><div class="row"><a class="btn ${h?'btn-gold':'btn-plum'}" href="#join" data-pick="${h?'榮譽會員':'贊助會員'}">就選${h?'榮譽會員':'贊助會員'}</a><button class="btn btn-ghost" type="button" id="q-again">再測一次</button></div></div>`;
+    qb.querySelector('[data-pick]').addEventListener('click',pickHandler);
+    $('#q-again').addEventListener('click',()=>{qi=0;score=0;renderQ()});
+  }
+};
+renderQ();
+
+/* pick tier from any CTA */
+function pickHandler(){const v=this.dataset.pick;const r=document.querySelector(`input[name="方案"][value="${v}"]`);if(r){r.checked=true;$('#tier-pick').classList.remove('bad')}}
+$$('[data-pick]').forEach(a=>a.addEventListener('click',pickHandler));
+
+/* share */
+const url=location.href.split('#')[0];
+const text=$('#share-text').textContent.trim();
+$('#btn-line').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);
+const smsg=$('#share-msg');
+const copy=async()=>{try{await navigator.clipboard.writeText(text+'\n'+url);smsg.textContent='已複製，貼到 LINE 或 FB 就好！'}catch(e){const t=document.createElement('textarea');t.value=text+'\n'+url;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();smsg.textContent='已複製，貼到 LINE 或 FB 就好！'}};
+$('#btn-copy').addEventListener('click',copy);
+$('#btn-share').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:document.title,text,url})}catch(e){}}else copy()});
+
+/* form */
+const form=$('#apply');
+const phoneOk=v=>/^09\d{8}$/.test(v.replace(/[\s-]/g,''));
+const check=(el)=>{
+  const f=el.closest('.field');if(!f)return true;
+  let ok=true;
+  if(el.id==='f-name')ok=!!el.value.trim();
+  if(el.id==='f-phone')ok=phoneOk(el.value);
+  if(el.id==='f-branch')ok=!!el.value;
+  if(el.id==='f-mail')ok=!el.value||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value);
+  f.classList.toggle('bad',!ok);el.setAttribute('aria-invalid',!ok);return ok;
+};
+['#f-name','#f-phone','#f-branch','#f-mail'].forEach(s=>{const el=$(s);el.addEventListener('blur',()=>check(el));el.addEventListener('input',()=>{if(el.closest('.field').classList.contains('bad'))check(el)})});
+$$('input[name="方案"]').forEach(r=>r.addEventListener('change',()=>$('#tier-pick').classList.remove('bad')));
+form.addEventListener('submit',e=>{
+  let ok=true,first=null;
+  const tier=form.querySelector('input[name="方案"]:checked');
+  if(!tier){ok=false;$('#tier-pick').classList.add('bad');first=first||$('#tier-pick input')}
+  ['#f-name','#f-phone','#f-branch','#f-mail'].forEach(s=>{if(!check($(s))){ok=false;first=first||$(s)}});
+  if(!ok){e.preventDefault();first&&first.focus();return}
+  const ph=$('#f-phone');ph.value=ph.value.replace(/[\s-]/g,'');
+  // the hosting platform's data-works-form handler also listens to this submit event
+  setTimeout(()=>{
+    $('#form-body').style.display='none';
+    $('#succ-title').textContent=`${tier.value}申請成功！`;
+    const s=$('#success');s.style.display='block';s.focus();
+    s.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+    burst();
+  },0);
+  e.preventDefault();
+});
+
+/* confetti */
+function burst(){
+  if(reduce)return;
+  const c=$('#confetti'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const cols=['#F1DC97','#C9A24B','#8B5A96','#D2603A','#FFF6DD'];
+  const P=Array.from({length:160},()=>({x:c.width/2,y:c.height*.45,vx:(Math.random()-.5)*16,vy:-Math.random()*16-4,s:6+Math.random()*8,r:Math.random()*6,c:cols[Math.random()*cols.length|0]}));
+  let f=0;const tick=()=>{x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.45;p.x+=p.vx;p.y+=p.vy;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++f<150)requestAnimationFrame(tick);else x.clearRect(0,0,c.width,c.height)};tick();
+}
+})();
+</script>
+<script src="/static/works-form.js" defer></script>
+</body>
+</html>

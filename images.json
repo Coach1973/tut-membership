@@ -1,0 +1,35 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "IMG-001.webp",
+    "section": "贊助會員・Podcast 專訪卡片",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "A warm, intimate podcast recording corner inside a Taiwanese university alumni lounge at golden hour: two professional condenser microphones on boom arms over a walnut table, over-ear headphones, a ceramic tea cup, soft deep-plum acoustic panels on the wall, a small brass desk lamp glowing, blurred window with red flame-tree leaves outside, cinematic shallow depth of field, rich aubergine purple and antique gold color palette, editorial photography style, no people facing camera, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "Podcast 專訪的錄音情境圖，紫金色調",
+    "alt": "溫暖的 Podcast 錄音角落，兩支麥克風與耳機放在木桌上"
+  },
+  {
+    "id": "IMG-002",
+    "file": "IMG-002.webp",
+    "section": "轉傳區・直式海報背景",
+    "type": "圖解背景",
+    "ratio": "4:5",
+    "ref": "hero-campus.webp（校友會召集令主視覺）",
+    "prompt": "Vertical poster background: a grand alumni hall of honor at dusk, a wall of empty ornate gold-framed plaques glowing softly under warm spotlights, deep aubergine purple walls, polished dark floor reflecting golden light, a few red flame-tree petals floating in the air, lots of clean dark negative space in the lower half for overlaid typography, luxurious ceremonial mood, cinematic lighting, painterly realism, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "直式海報背景：燙金榮譽牆，下半部留白給文字",
+    "alt": "深紫色牆面上一排金框榮譽名牌，燈光溫暖"
+  },
+  {
+    "id": "IMG-003",
+    "file": "IMG-003.webp",
+    "section": "轉傳區・橫式海報背景",
+    "type": "圖解背景",
+    "ratio": "16:9",
+    "ref": "memory-hero.webp（記憶牆主視覺）",
+    "prompt": "Horizontal banner background in illustrated vintage-collage style: a Taiwanese university campus at golden sunset with a red-brick building, flame trees in bloom and a modern curved hall, framed by scattered polaroid photos, old letters and gold foil accents along the edges, warm amber sky fading into deep plum purple on the left side to leave space for headline text, nostalgic and proud mood, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "橫式海報背景：校園黃昏拼貼，左側留白放標題",
+    "alt": "黃昏的南應大校園插畫，四周散落拍立得照片"
+  }
+]
